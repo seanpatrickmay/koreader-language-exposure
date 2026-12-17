@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Language Exposure KOReader plugin preview showing inline translations, tap-to-reveal word card, and offline review">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Subtle dark backdrop so it looks great on both GitHub light & dark themes -->
+  <rect width="960" height="560" rx="18" fill="#0f141c"/>
+  <text x="480" y="34" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#8b949e" letter-spacing="0.06em">LANGUAGE EXPOSURE FOR KOREADER  ·  OFFLINE E-INK PREVIEW</text>
+
+  <!-- ==================== LEFT DEVICE: INLINE READING + WORD CARD ==================== -->
+  <g transform="translate(48, 54)" filter="url(#shadow)">
+    <!-- E-reader bezel -->
+    <rect x="0" y="0" width="410" height="476" rx="26" fill="#1c2128" stroke="#30363d" stroke-width="2"/>
+    <!-- E-ink paper screen -->
+    <rect x="18" y="20" width="374" height="436" rx="6" fill="#f6f3eb" stroke="#d0cbc0" stroke-width="1"/>
+
+    <!-- Chapter header -->
+    <text x="205" y="46" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#6b665d" letter-spacing="0.14em">CHAPTER IV</text>
+
+    <!-- Book prose with inline foreign-language overlays (subtle dotted underline marks translated words) -->
+    <g font-family="Georgia, 'Times New Roman', serif" font-size="15.5" fill="#1b1a18">
+      <text x="40" y="82">By dusk the rain had eased to a thin mist</text>
+      <text x="40" y="106">against the glass. Inside, the</text>
+      <!-- Translated word 1: bougie (French) -->
+      <rect x="247" y="90" width="54" height="20" rx="3" fill="#e9e4d8"/>
+      <text x="251" y="106" font-weight="600" fill="#111111">bougie</text>
+      <line x1="251" y1="109" x2="297" y2="109" stroke="#55514a" stroke-width="1.2" stroke-dasharray="2,2"/>
+      <text x="305" y="106">flickered</text>
+
+      <text x="40" y="130">beside the open map, throwing long shadows</text>
+      <text x="40" y="154">across the wooden table. Near the hearth,</text>
+
+      <text x="40" y="178">the</text>
+      <!-- Translated word 2: chat (French) -->
+      <text x="66" y="178" font-weight="600" fill="#111111">chat</text>
+      <line x1="66" y1="181" x2="98" y2="181" stroke="#55514a" stroke-width="1.2" stroke-dasharray="2,2"/>
+      <text x="104" y="178">lay curled on a folded wool blanket</text>
+
+      <text x="40" y="202">while a small</text>
+      <!-- Translated word 3: 马 (mǎ) (Mandarin + Pinyin) -->
+      <text x="137" y="202" font-family="'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="600" font-size="14.5" fill="#111111">马</text>
+      <text x="153" y="202" font-size="12.5" fill="#4a4740">(mǎ)</text>
+      <line x1="137" y1="205" x2="181" y2="205" stroke="#55514a" stroke-width="1.2" stroke-dasharray="2,2"/>
+      <text x="187" y="202">stood waiting by the stone</text>
+
+      <text x="40" y="226">gate. She picked up the</text>
+      <!-- Translated word 4: cuchillo (Spanish) -->
+      <text x="206" y="226" font-weight="600" fill="#111111">cuchillo</text>
+      <line x1="206" y1="229" x2="262" y2="229" stroke="#55514a" stroke-width="1.2" stroke-dasharray="2,2"/>
+      <text x="268" y="226">and cut a slice</text>
+
+      <text x="40" y="250">of bread before the road called her north.</text>
+    </g>
+
+    <!-- Tap-to-reveal Word Card (matches study_view.lua e-ink styling: white card, 2px black border) -->
+    <g transform="translate(32, 274)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="346" height="148" rx="10" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+      <text x="18" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="600" fill="#444444" letter-spacing="0.04em">FRENCH  ·  FEMININE NOUN</text>
+      <text x="326" y="25" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#111111">✕</text>
+      <text x="18" y="56" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#111111">la bougie</text>
+      <text x="18" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#222222">candle — a wax light with a wick</text>
+
+      <!-- Pill action buttons -->
+      <rect x="18" y="96" width="146" height="32" rx="16" fill="#111111"/>
+      <text x="91" y="116" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#ffffff">✓ I know this</text>
+
+      <rect x="174" y="96" width="154" height="32" rx="16" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+      <text x="251" y="116" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#111111">+ Save for review</text>
+    </g>
+
+    <!-- KOReader status footer -->
+    <text x="36" y="445" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#5b574f">p. 42 / 318</text>
+    <text x="205" y="445" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#5b574f">4 words · offline</text>
+    <text x="374" y="445" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#5b574f">13%</text>
+  </g>
+
+  <!-- ==================== RIGHT DEVICE: STOCK KOREADER MENU + OFFLINE STUDY ==================== -->
+  <g transform="translate(502, 54)" filter="url(#shadow)">
+    <!-- E-reader bezel -->
+    <rect x="0" y="0" width="410" height="476" rx="26" fill="#1c2128" stroke="#30363d" stroke-width="2"/>
+    <!-- E-ink paper screen -->
+    <rect x="18" y="20" width="374" height="436" rx="6" fill="#f6f3eb" stroke="#d0cbc0" stroke-width="1"/>
+
+    <!-- Stock KOReader Tools -> Language exposure menu mock -->
+    <rect x="18" y="20" width="374" height="38" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+    <text x="34" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#111111">Tools  ›  Language exposure</text>
+    <text x="376" y="44" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#111111">✕</text>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#111111">
+      <rect x="18" y="58" width="374" height="32" fill="#ffffff"/>
+      <text x="34" y="79">Languages (French, Mandarin, Spanish)</text>
+      <text x="376" y="79" text-anchor="end" fill="#444444">›</text>
+      <line x1="30" y1="90" x2="380" y2="90" stroke="#dddddd" stroke-width="1"/>
+
+      <rect x="18" y="90" width="374" height="32" fill="#ffffff"/>
+      <text x="34" y="111">Words per page (Auto: 6)</text>
+      <text x="376" y="111" text-anchor="end" fill="#444444">›</text>
+      <line x1="30" y1="122" x2="380" y2="122" stroke="#dddddd" stroke-width="1"/>
+
+      <rect x="18" y="122" width="374" height="32" fill="#ffffff"/>
+      <text x="34" y="143">Phrases &amp; sentences (Auto)</text>
+      <text x="376" y="143" text-anchor="end" fill="#444444">›</text>
+      <line x1="30" y1="154" x2="380" y2="154" stroke="#dddddd" stroke-width="1"/>
+
+      <rect x="18" y="154" width="374" height="32" fill="#ffffff"/>
+      <text x="34" y="175">Mandarin (Pinyin) — Word + Pinyin</text>
+      <text x="376" y="175" text-anchor="end" fill="#444444">›</text>
+      <line x1="30" y1="186" x2="380" y2="186" stroke="#111111" stroke-width="1"/>
+
+      <rect x="18" y="186" width="374" height="32" fill="#ffffff"/>
+      <text x="34" y="207" font-weight="600">Study &amp; review (5 due)</text>
+      <text x="376" y="207" text-anchor="end" fill="#444444">›</text>
+      <line x1="30" y1="218" x2="380" y2="218" stroke="#dddddd" stroke-width="1"/>
+
+      <rect x="18" y="218" width="374" height="32" fill="#ffffff"/>
+      <text x="34" y="239">Offline mode (sync optional)</text>
+      <text x="376" y="239" text-anchor="end" fill="#444444">✓</text>
+      <line x1="18" y1="250" x2="392" y2="250" stroke="#111111" stroke-width="1.2"/>
+    </g>
+
+    <!-- Offline FSRS Study Card preview below the menu -->
+    <g transform="translate(32, 266)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="346" height="172" rx="10" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+      <text x="18" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="600" fill="#444444" letter-spacing="0.04em">CHAPTER BREAK REVIEW  ·  2 OF 5</text>
+      <!-- Thin progress bar -->
+      <rect x="18" y="32" width="310" height="3" rx="1.5" fill="#dcdcdc"/>
+      <rect x="18" y="32" width="124" height="3" rx="1.5" fill="#111111"/>
+
+      <text x="173" y="70" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#111111">le cheval</text>
+      <text x="173" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#333333">horse — a large riding animal</text>
+      <text x="173" y="112" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="11.5" fill="#555555">“…while a small horse stood waiting by the gate.”</text>
+
+      <!-- FSRS 4-grade buttons -->
+      <rect x="18" y="128" width="72" height="30" rx="15" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+      <text x="54" y="147" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#111111">Again</text>
+
+      <rect x="97" y="128" width="72" height="30" rx="15" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+      <text x="133" y="147" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#111111">Hard</text>
+
+      <rect x="176" y="128" width="72" height="30" rx="15" fill="#111111"/>
+      <text x="212" y="147" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#ffffff">Good</text>
+
+      <rect x="255" y="128" width="73" height="30" rx="15" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+      <text x="291" y="147" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#111111">Easy</text>
+    </g>
+  </g>
+</svg>
